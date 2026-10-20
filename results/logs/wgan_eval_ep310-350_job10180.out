@@ -1,0 +1,36 @@
+Using device: cuda
+Checkpoints: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints
+Data: /home/tanmoyhazra/gan_project/data/brain_glioma
+Output: wgan_epochs_210_300_metrics.txt
+Samples per checkpoint: 2048, batch_size: 32
+Found 5000 real images.
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Found 5 checkpoints in range (Epoch 310 to wgan_epoch_350.pth). Evaluating...
+[INFO] Removing existing output file: wgan_epochs_210_300_metrics.txt
+
+=== Evaluating /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_310.pth ===
+[INFO] Updating FID with real dataset (batches)...
+[INFO] Generating fakes and updating metrics in batches...
+[DONE] epoch=309 FID=108.3311 LPIPS=0.4098 SSIM=0.4913 PSNR=15.6926
+
+=== Evaluating /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_320.pth ===
+[INFO] Updating FID with real dataset (batches)...
+[INFO] Generating fakes and updating metrics in batches...
+[DONE] epoch=319 FID=103.3908 LPIPS=0.4010 SSIM=0.5094 PSNR=16.0973
+
+=== Evaluating /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_330.pth ===
+[INFO] Updating FID with real dataset (batches)...
+[INFO] Generating fakes and updating metrics in batches...
+[DONE] epoch=329 FID=110.7358 LPIPS=0.4045 SSIM=0.4970 PSNR=15.5255
+
+=== Evaluating /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_340.pth ===
+[INFO] Updating FID with real dataset (batches)...
+[INFO] Generating fakes and updating metrics in batches...
+[DONE] epoch=339 FID=108.0580 LPIPS=0.4104 SSIM=0.4887 PSNR=15.5251
+
+=== Evaluating /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_350.pth ===
+[INFO] Updating FID with real dataset (batches)...
+[INFO] Generating fakes and updating metrics in batches...
+[DONE] epoch=349 FID=100.9456 LPIPS=0.4029 SSIM=0.5043 PSNR=15.8716
+[INFO] Summary CSV saved to wgan_epochs_210_300_metrics.csv

@@ -1,0 +1,427 @@
+Using device: cuda
+Loaded 5000 images from /home/tanmoyhazra/gan_project/data/brain_glioma
+Sanity check passed: shapes are consistent.
+Starting from scratch.
+Training...
+
+Epoch 1/200 | D: -31.8850 | G: 19.8454
+
+Epoch 2/200 | D: -16.6282 | G: 21.3713
+
+Epoch 3/200 | D: -16.4259 | G: 26.6232
+
+Epoch 4/200 | D: -12.1100 | G: 22.4309
+
+Epoch 5/200 | D: -10.1521 | G: 14.1437
+
+Epoch 6/200 | D: -9.8108 | G: 22.1981
+
+Epoch 7/200 | D: -9.7828 | G: 26.9607
+
+Epoch 8/200 | D: -10.0023 | G: 31.5958
+
+Epoch 9/200 | D: -10.4483 | G: 35.5925
+
+Epoch 10/200 | D: -10.7859 | G: 38.0425
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_10.pth
+
+Epoch 11/200 | D: -11.2461 | G: 39.8907
+
+Epoch 12/200 | D: -11.3014 | G: 39.7081
+
+Epoch 13/200 | D: -11.4701 | G: 34.8908
+
+Epoch 14/200 | D: -11.0653 | G: 30.7289
+
+Epoch 15/200 | D: -10.3697 | G: 31.1460
+
+Epoch 16/200 | D: -10.3032 | G: 30.5111
+
+Epoch 17/200 | D: -10.1556 | G: 26.9681
+
+Epoch 18/200 | D: -10.0320 | G: 27.2568
+
+Epoch 19/200 | D: -9.7147 | G: 25.8076
+
+Epoch 20/200 | D: -9.4141 | G: 24.5362
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_20.pth
+
+Epoch 21/200 | D: -9.0182 | G: 23.7603
+
+Epoch 22/200 | D: -8.9307 | G: 23.1644
+
+Epoch 23/200 | D: -8.4972 | G: 22.6237
+
+Epoch 24/200 | D: -8.3073 | G: 21.6495
+
+Epoch 25/200 | D: -8.0567 | G: 20.2963
+
+Epoch 26/200 | D: -7.9381 | G: 19.2481
+
+Epoch 27/200 | D: -7.7359 | G: 18.9900
+
+Epoch 28/200 | D: -7.7287 | G: 18.4641
+
+Epoch 29/200 | D: -7.5669 | G: 13.3357
+
+Epoch 30/200 | D: -7.4193 | G: 13.1822
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_30.pth
+
+Epoch 31/200 | D: -7.2503 | G: 11.4126
+
+Epoch 32/200 | D: -6.9667 | G: 7.6987
+
+Epoch 33/200 | D: -7.1026 | G: 8.5121
+
+Epoch 34/200 | D: -6.9339 | G: 7.7490
+
+Epoch 35/200 | D: -6.9648 | G: 7.3757
+
+Epoch 36/200 | D: -6.6790 | G: 7.5141
+
+Epoch 37/200 | D: -6.6006 | G: 6.5338
+
+Epoch 38/200 | D: -6.6486 | G: 5.4070
+
+Epoch 39/200 | D: -6.4375 | G: 5.0770
+
+Epoch 40/200 | D: -6.3043 | G: 2.7167
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_40.pth
+
+Epoch 41/200 | D: -6.3312 | G: 0.3957
+
+Epoch 42/200 | D: -6.1077 | G: 1.2137
+
+Epoch 43/200 | D: -6.1535 | G: -0.9983
+
+Epoch 44/200 | D: -6.1802 | G: -1.6954
+
+Epoch 45/200 | D: -5.8983 | G: -2.0786
+
+Epoch 46/200 | D: -5.8652 | G: -1.3078
+
+Epoch 47/200 | D: -5.9179 | G: -2.6858
+
+Epoch 48/200 | D: -5.8469 | G: -3.5904
+
+Epoch 49/200 | D: -5.7258 | G: -4.0908
+
+Epoch 50/200 | D: -5.8285 | G: -4.6377
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_50.pth
+
+Epoch 51/200 | D: -5.7982 | G: -5.7783
+
+Epoch 52/200 | D: -5.8450 | G: -8.9569
+
+Epoch 53/200 | D: -5.8799 | G: -6.3799
+
+Epoch 54/200 | D: -5.7418 | G: -6.3070
+
+Epoch 55/200 | D: -5.7430 | G: -7.5635
+
+Epoch 56/200 | D: -5.7325 | G: -7.6648
+
+Epoch 57/200 | D: -5.7586 | G: -9.1677
+
+Epoch 58/200 | D: -5.8511 | G: -8.6184
+
+Epoch 59/200 | D: -5.6118 | G: -9.6047
+
+Epoch 60/200 | D: -5.8846 | G: -9.6305
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_60.pth
+
+Epoch 61/200 | D: -5.7051 | G: -9.6780
+
+Epoch 62/200 | D: -5.8622 | G: -9.2844
+
+Epoch 63/200 | D: -5.8267 | G: -11.7409
+
+Epoch 64/200 | D: -5.8845 | G: -13.2911
+
+Epoch 65/200 | D: -5.8757 | G: -12.5271
+
+Epoch 66/200 | D: -5.9161 | G: -13.2803
+
+Epoch 67/200 | D: -6.0077 | G: -13.1489
+
+Epoch 68/200 | D: -5.9724 | G: -12.5455
+
+Epoch 69/200 | D: -6.0050 | G: -12.6597
+
+Epoch 70/200 | D: -6.1454 | G: -12.9948
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_70.pth
+
+Epoch 71/200 | D: -6.1369 | G: -13.3284
+
+Epoch 72/200 | D: -5.9341 | G: -10.7281
+
+Epoch 73/200 | D: -6.1075 | G: -12.2734
+
+Epoch 74/200 | D: -6.0704 | G: -13.4259
+
+Epoch 75/200 | D: -6.0280 | G: -15.2482
+
+Epoch 76/200 | D: -6.1312 | G: -14.5229
+
+Epoch 77/200 | D: -6.2061 | G: -15.3993
+
+Epoch 78/200 | D: -6.0796 | G: -15.0254
+
+Epoch 79/200 | D: -6.3099 | G: -14.0603
+
+Epoch 80/200 | D: -6.1729 | G: -14.8142
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_80.pth
+
+Epoch 81/200 | D: -6.2823 | G: -13.6472
+
+Epoch 82/200 | D: -6.0429 | G: -14.1228
+
+Epoch 83/200 | D: -6.1313 | G: -14.9383
+
+Epoch 84/200 | D: -6.2344 | G: -14.9380
+
+Epoch 85/200 | D: -6.3467 | G: -14.2118
+
+Epoch 86/200 | D: -6.2519 | G: -14.2351
+
+Epoch 87/200 | D: -6.3206 | G: -14.9309
+
+Epoch 88/200 | D: -6.4036 | G: -13.3381
+
+Epoch 89/200 | D: -6.2968 | G: -12.7190
+
+Epoch 90/200 | D: -6.2729 | G: -12.6908
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_90.pth
+
+Epoch 91/200 | D: -6.3743 | G: -14.4747
+
+Epoch 92/200 | D: -6.3401 | G: -14.3280
+
+Epoch 93/200 | D: -6.4392 | G: -14.5133
+
+Epoch 94/200 | D: -6.5114 | G: -15.4972
+
+Epoch 95/200 | D: -6.5120 | G: -13.8285
+
+Epoch 96/200 | D: -6.3871 | G: -13.9091
+
+Epoch 97/200 | D: -6.5446 | G: -14.9846
+
+Epoch 98/200 | D: -6.6525 | G: -12.4109
+
+Epoch 99/200 | D: -6.6049 | G: -13.0873
+
+Epoch 100/200 | D: -6.5430 | G: -12.0464
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_100.pth
+
+Epoch 101/200 | D: -6.7614 | G: -13.0745
+
+Epoch 102/200 | D: -6.6231 | G: -13.5900
+
+Epoch 103/200 | D: -6.8073 | G: -14.1473
+
+Epoch 104/200 | D: -6.5705 | G: -13.8713
+
+Epoch 105/200 | D: -6.6988 | G: -15.0137
+
+Epoch 106/200 | D: -6.7620 | G: -14.3393
+
+Epoch 107/200 | D: -6.7565 | G: -13.9259
+
+Epoch 108/200 | D: -6.7591 | G: -13.1834
+
+Epoch 109/200 | D: -6.7754 | G: -12.1690
+
+Epoch 110/200 | D: -6.8320 | G: -12.5397
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_110.pth
+
+Epoch 111/200 | D: -6.8245 | G: -10.6326
+
+Epoch 112/200 | D: -6.9243 | G: -10.4366
+
+Epoch 113/200 | D: -6.9556 | G: -12.3656
+
+Epoch 114/200 | D: -6.9664 | G: -12.5353
+
+Epoch 115/200 | D: -6.9679 | G: -12.0593
+
+Epoch 116/200 | D: -6.9279 | G: -12.8715
+
+Epoch 117/200 | D: -7.0289 | G: -12.5523
+
+Epoch 118/200 | D: -6.9577 | G: -13.7719
+
+Epoch 119/200 | D: -7.1856 | G: -13.4855
+
+Epoch 120/200 | D: -6.9207 | G: -12.8080
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_120.pth
+
+Epoch 121/200 | D: -7.1935 | G: -14.0441
+
+Epoch 122/200 | D: -7.2277 | G: -13.1103
+
+Epoch 123/200 | D: -7.3229 | G: -13.0474
+
+Epoch 124/200 | D: -7.3654 | G: -13.1631
+
+Epoch 125/200 | D: -7.1174 | G: -11.7256
+
+Epoch 126/200 | D: -7.2633 | G: -11.7599
+
+Epoch 127/200 | D: -7.1960 | G: -10.3582
+
+Epoch 128/200 | D: -7.2867 | G: -10.6723
+
+Epoch 129/200 | D: -7.3649 | G: -11.2528
+
+Epoch 130/200 | D: -7.3188 | G: -11.3818
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_130.pth
+
+Epoch 131/200 | D: -7.3443 | G: -11.8308
+
+Epoch 132/200 | D: -7.3995 | G: -10.3339
+
+Epoch 133/200 | D: -7.4978 | G: -11.3493
+
+Epoch 134/200 | D: -7.5265 | G: -12.2794
+
+Epoch 135/200 | D: -7.6092 | G: -12.0615
+
+Epoch 136/200 | D: -7.6196 | G: -12.6068
+
+Epoch 137/200 | D: -7.5747 | G: -12.2317
+
+Epoch 138/200 | D: -7.5824 | G: -9.8815
+
+Epoch 139/200 | D: -7.5189 | G: -9.6989
+
+Epoch 140/200 | D: -7.6757 | G: -11.0646
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_140.pth
+
+Epoch 141/200 | D: -7.5487 | G: -10.5775
+
+Epoch 142/200 | D: -7.7857 | G: -9.9694
+
+Epoch 143/200 | D: -7.6280 | G: -10.1315
+
+Epoch 144/200 | D: -7.6606 | G: -9.7471
+
+Epoch 145/200 | D: -7.8019 | G: -11.1286
+
+Epoch 146/200 | D: -7.7689 | G: -12.4298
+
+Epoch 147/200 | D: -7.9376 | G: -11.7895
+
+Epoch 148/200 | D: -7.9218 | G: -11.3376
+
+Epoch 149/200 | D: -7.9376 | G: -10.3795
+
+Epoch 150/200 | D: -7.8383 | G: -9.5122
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_150.pth
+
+Epoch 151/200 | D: -8.0384 | G: -8.3232
+
+Epoch 152/200 | D: -7.9528 | G: -10.0555
+
+Epoch 153/200 | D: -7.7964 | G: -9.6682
+
+Epoch 154/200 | D: -8.0732 | G: -9.6999
+
+Epoch 155/200 | D: -8.0196 | G: -11.4311
+
+Epoch 156/200 | D: -8.1636 | G: -9.4836
+
+Epoch 157/200 | D: -7.9897 | G: -9.3647
+
+Epoch 158/200 | D: -8.1668 | G: -9.0892
+
+Epoch 159/200 | D: -8.3107 | G: -7.0534
+
+Epoch 160/200 | D: -8.0824 | G: -8.0413
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_160.pth
+
+Epoch 161/200 | D: -8.0780 | G: -8.4772
+
+Epoch 162/200 | D: -8.2194 | G: -7.5964
+
+Epoch 163/200 | D: -8.0987 | G: -8.0738
+
+Epoch 164/200 | D: -8.2249 | G: -7.6283
+
+Epoch 165/200 | D: -8.2867 | G: -8.5744
+
+Epoch 166/200 | D: -8.3588 | G: -8.1492
+
+Epoch 167/200 | D: -8.4131 | G: -7.5270
+
+Epoch 168/200 | D: -8.3448 | G: -7.9231
+
+Epoch 169/200 | D: -8.2588 | G: -8.3105
+
+Epoch 170/200 | D: -8.2560 | G: -6.3685
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_170.pth
+
+Epoch 171/200 | D: -8.4095 | G: -7.9279
+
+Epoch 172/200 | D: -8.3249 | G: -7.8513
+
+Epoch 173/200 | D: -8.3638 | G: -8.2163
+
+Epoch 174/200 | D: -8.4107 | G: -8.0440
+
+Epoch 175/200 | D: -8.4118 | G: -7.4837
+
+Epoch 176/200 | D: -8.4070 | G: -7.6124
+
+Epoch 177/200 | D: -8.3906 | G: -7.3711
+
+Epoch 178/200 | D: -8.5683 | G: -7.6897
+
+Epoch 179/200 | D: -8.4896 | G: -8.2102
+
+Epoch 180/200 | D: -8.6271 | G: -8.4227
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_180.pth
+
+Epoch 181/200 | D: -8.5969 | G: -7.9332
+
+Epoch 182/200 | D: -8.6758 | G: -7.6219
+
+Epoch 183/200 | D: -8.7560 | G: -6.9275
+
+Epoch 184/200 | D: -8.7336 | G: -7.8066
+
+Epoch 185/200 | D: -8.8619 | G: -8.4590
+
+Epoch 186/200 | D: -8.9396 | G: -7.8442
+
+Epoch 187/200 | D: -8.8549 | G: -6.9954
+
+Epoch 188/200 | D: -8.6110 | G: -7.4127
+
+Epoch 189/200 | D: -8.9783 | G: -8.5806
+
+Epoch 190/200 | D: -8.6513 | G: -7.7691
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_190.pth
+
+Epoch 191/200 | D: -8.9342 | G: -8.0323
+
+Epoch 192/200 | D: -9.0295 | G: -5.9995
+
+Epoch 193/200 | D: -8.9782 | G: -5.4900
+
+Epoch 194/200 | D: -8.8474 | G: -4.1994
+
+Epoch 195/200 | D: -8.9322 | G: -4.9277
+
+Epoch 196/200 | D: -8.8742 | G: -4.8816
+
+Epoch 197/200 | D: -8.9449 | G: -4.7915
+
+Epoch 198/200 | D: -9.1406 | G: -4.4321
+
+Epoch 199/200 | D: -8.8891 | G: -4.2143
+
+Epoch 200/200 | D: -8.9638 | G: -3.8520
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_200.pth
+
+Training complete! Checkpoints, generated samples, and loss graph saved in: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output

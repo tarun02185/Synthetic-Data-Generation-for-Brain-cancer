@@ -1,0 +1,11 @@
+stage,script,epoch,FID,IS,recon_SSIM,recon_PSNR,recon_LPIPS,source_log
+1_base,stage1_train.py,21,271.13,3.68,0.6666,19.72,0.3056,wavelet_stage1_ep021-120_job7802.out
+1_base,stage1_train.py,25,258.17,3.56,0.6406,18.91,0.3161,wavelet_stage1_ep021-120_job7802.out
+1_base,stage1_train.py,50,195.64,2.50,0.6539,19.37,0.3128,wavelet_stage1_ep021-120_job7802.out
+1_base,stage1_train.py,75,235.03,2.31,0.6520,19.52,0.3028,wavelet_stage1_ep021-120_job7802.out
+1_base,stage1_train.py,100,226.97,2.69,0.6264,18.93,0.3070,wavelet_stage1_ep021-120_job7802.out
+2_retune,stage2_retune.py,80,202.60,2.16,0.6186,18.65,0.2942,wavelet_stage2_retune_ep071-100_job7986.out
+2_retune,stage2_retune.py,90,194.21,2.13,0.6149,18.60,0.2968,wavelet_stage2_retune_ep071-100_job7986.out
+2_retune,stage2_retune.py,100,202.55,2.31,0.6034,18.33,0.2973,wavelet_stage2_retune_ep071-100_job7986.out
+3_finetune,stage3_finetune.py,100,201.33,2.34,0.6226,18.33,0.3120,wavelet_stage3_finetune_ep091-110_job8000.out
+3_finetune,stage3_finetune.py,110,215.37,2.39,0.6191,18.23,0.3072,wavelet_stage3_finetune_ep091-110_job8000.out

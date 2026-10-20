@@ -1,0 +1,4 @@
+CUDA available: True
+Device: cuda
+Using GPU: NVIDIA H100 NVL
+Found 5000 images in /home/tanmoyhazra/gan_project/data/brain_glioma

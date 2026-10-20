@@ -1,0 +1,62 @@
+Using device: cuda
+Loaded 5000 images
+Sanity check passed.
+Resuming from /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_350.pth
+Training...
+
+Epoch 351/375 | D: -10.9430 | G: -18.6880
+
+Epoch 352/375 | D: -10.8789 | G: -18.6793
+
+Epoch 353/375 | D: -10.9940 | G: -19.8478
+
+Epoch 354/375 | D: -11.1317 | G: -19.0215
+
+Epoch 355/375 | D: -10.8098 | G: -18.3146
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_355.pth
+
+Epoch 356/375 | D: -10.8476 | G: -18.3056
+
+Epoch 357/375 | D: -11.0640 | G: -18.8315
+
+Epoch 358/375 | D: -11.1188 | G: -18.3530
+
+Epoch 359/375 | D: -11.1794 | G: -17.9797
+
+Epoch 360/375 | D: -11.0787 | G: -18.5407
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_360.pth
+
+Epoch 361/375 | D: -10.9993 | G: -19.1627
+
+Epoch 362/375 | D: -10.9189 | G: -18.8670
+
+Epoch 363/375 | D: -11.0398 | G: -18.0281
+
+Epoch 364/375 | D: -10.9503 | G: -17.9640
+
+Epoch 365/375 | D: -10.9878 | G: -19.1143
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_365.pth
+
+Epoch 366/375 | D: -11.0751 | G: -18.6307
+
+Epoch 367/375 | D: -11.2212 | G: -19.3039
+
+Epoch 368/375 | D: -11.0937 | G: -18.9691
+
+Epoch 369/375 | D: -10.9700 | G: -20.1345
+
+Epoch 370/375 | D: -11.0609 | G: -21.4166
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_370.pth
+
+Epoch 371/375 | D: -10.9766 | G: -20.1675
+
+Epoch 372/375 | D: -11.0458 | G: -21.5416
+
+Epoch 373/375 | D: -11.1899 | G: -20.4957
+
+Epoch 374/375 | D: -11.3052 | G: -20.2599
+
+Epoch 375/375 | D: -11.0616 | G: -19.8953
+Checkpoint saved: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output/checkpoints/wgan_epoch_375.pth
+
+Training complete! Checkpoints and images saved in: /home/tanmoyhazra/gan_project/wgan_resnet_pytorch_512_output

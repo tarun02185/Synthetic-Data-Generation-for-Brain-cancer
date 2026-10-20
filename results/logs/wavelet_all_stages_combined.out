@@ -1,0 +1,406 @@
+GPU cache cleared. Allocated: 0.0 MB
+--- HPC V8.4 Wavelet-VAE-GAN (All Fixes) ---
+Device: cuda
+Found 5000 images in /home/tanmoyhazra/gan_project/data/
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Resuming from checkpoint: /home/tanmoyhazra/gan_project/checkpoints_gw/checkpoint_epoch_0020.pth
+Resumed. Starting from Epoch 20
+Training from Epoch 20 for 100 epochs.
+
+Epoch 21 Losses: D=0.5911, G=6.7652, L1=0.1052, KL=0.9043
+Epoch 21 Debug: Pre-Tanh Min/Max/Mean: -4.8737/0.4787/-2.0143
+--- Starting Evaluation for Epoch 21 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 21 Eval: FID=271.13, IS=3.68, SSIM=0.6666, PSNR=19.72, LPIPS=0.3056
+--- Finished Evaluation for Epoch 21 ---
+
+Epoch 22 Losses: D=0.4934, G=6.9895, L1=0.1046, KL=0.8892
+Epoch 22 Debug: Pre-Tanh Min/Max/Mean: -4.8524/0.8457/-2.2605
+
+Epoch 23 Losses: D=0.5044, G=6.9870, L1=0.1068, KL=0.8631
+Epoch 23 Debug: Pre-Tanh Min/Max/Mean: -4.8297/0.7156/-2.3187
+
+Epoch 24 Losses: D=0.4942, G=7.0184, L1=0.1054, KL=0.8717
+Epoch 24 Debug: Pre-Tanh Min/Max/Mean: -4.9049/0.5190/-2.0628
+
+Epoch 25 Losses: D=0.4903, G=6.9050, L1=0.1048, KL=0.8509
+Epoch 25 Debug: Pre-Tanh Min/Max/Mean: -4.8077/0.5537/-2.1246
+--- Starting Evaluation for Epoch 25 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 25 Eval: FID=258.17, IS=3.56, SSIM=0.6406, PSNR=18.91, LPIPS=0.3161
+--- Finished Evaluation for Epoch 25 ---
+
+Epoch 26 Losses: D=0.4842, G=6.9732, L1=0.1054, KL=0.8419
+Epoch 26 Debug: Pre-Tanh Min/Max/Mean: -4.6972/0.3156/-2.0976
+
+Epoch 27 Losses: D=0.4159, G=7.1034, L1=0.1047, KL=0.8587
+Epoch 27 Debug: Pre-Tanh Min/Max/Mean: -4.8220/0.2689/-2.1624
+
+Epoch 28 Losses: D=0.4155, G=7.1339, L1=0.1050, KL=0.8346
+Epoch 28 Debug: Pre-Tanh Min/Max/Mean: -4.7637/0.6947/-2.1145
+
+Epoch 29 Losses: D=0.4178, G=7.0531, L1=0.1041, KL=0.8395
+Epoch 29 Debug: Pre-Tanh Min/Max/Mean: -4.9114/0.6391/-2.1975
+
+Epoch 30 Losses: D=0.3725, G=7.1185, L1=0.1031, KL=0.8378
+Epoch 30 Debug: Pre-Tanh Min/Max/Mean: -4.7818/0.1292/-2.1121
+Saving checkpoint and samples at Epoch 30
+
+Epoch 31 Losses: D=0.3890, G=7.0589, L1=0.1031, KL=0.8284
+Epoch 31 Debug: Pre-Tanh Min/Max/Mean: -4.9373/0.9152/-2.1088
+
+Epoch 32 Losses: D=0.4494, G=6.9838, L1=0.1041, KL=0.8348
+Epoch 32 Debug: Pre-Tanh Min/Max/Mean: -4.8065/0.5205/-2.5042
+
+Epoch 33 Losses: D=0.3827, G=7.0980, L1=0.1037, KL=0.8268
+Epoch 33 Debug: Pre-Tanh Min/Max/Mean: -4.8035/0.2165/-1.9929
+
+Epoch 34 Losses: D=0.4451, G=6.9929, L1=0.1044, KL=0.8247
+Epoch 34 Debug: Pre-Tanh Min/Max/Mean: -4.7491/0.8439/-2.8594
+
+Epoch 35 Losses: D=0.4511, G=7.0365, L1=0.1050, KL=0.8440
+Epoch 35 Debug: Pre-Tanh Min/Max/Mean: -4.8684/0.7002/-2.1161
+
+Epoch 36 Losses: D=0.4871, G=7.0176, L1=0.1059, KL=0.8417
+Epoch 36 Debug: Pre-Tanh Min/Max/Mean: -4.8620/0.7879/-2.1613
+
+Epoch 37 Losses: D=0.4558, G=7.0884, L1=0.1058, KL=0.8327
+Epoch 37 Debug: Pre-Tanh Min/Max/Mean: -4.8501/1.0130/-2.3591
+
+Epoch 38 Losses: D=0.4640, G=7.0913, L1=0.1057, KL=0.8327
+Epoch 38 Debug: Pre-Tanh Min/Max/Mean: -4.8642/0.7000/-2.2108
+
+Epoch 39 Losses: D=0.4946, G=7.0875, L1=0.1070, KL=0.8294
+Epoch 39 Debug: Pre-Tanh Min/Max/Mean: -4.7869/0.5713/-2.3377
+
+Epoch 40 Losses: D=0.4792, G=7.0358, L1=0.1055, KL=0.8415
+Epoch 40 Debug: Pre-Tanh Min/Max/Mean: -4.8136/0.5085/-2.4255
+Saving checkpoint and samples at Epoch 40
+
+Epoch 41 Losses: D=0.4992, G=7.0384, L1=0.1065, KL=0.8353
+Epoch 41 Debug: Pre-Tanh Min/Max/Mean: -4.7833/0.5880/-2.3863
+
+Epoch 42 Losses: D=0.5255, G=6.9812, L1=0.1059, KL=0.8410
+Epoch 42 Debug: Pre-Tanh Min/Max/Mean: -4.7017/0.3612/-2.3225
+
+Epoch 43 Losses: D=0.5066, G=7.0759, L1=0.1061, KL=0.8398
+Epoch 43 Debug: Pre-Tanh Min/Max/Mean: -4.7719/0.6636/-2.3987
+
+Epoch 44 Losses: D=0.4950, G=7.1375, L1=0.1069, KL=0.8325
+Epoch 44 Debug: Pre-Tanh Min/Max/Mean: -4.9484/0.9188/-2.4015
+
+Epoch 45 Losses: D=0.5371, G=7.0266, L1=0.1062, KL=0.8421
+Epoch 45 Debug: Pre-Tanh Min/Max/Mean: -4.7235/0.4888/-2.4399
+
+Epoch 46 Losses: D=0.5253, G=7.0782, L1=0.1067, KL=0.8415
+Epoch 46 Debug: Pre-Tanh Min/Max/Mean: -4.8064/0.6285/-2.3108
+
+Epoch 47 Losses: D=0.5236, G=7.1214, L1=0.1065, KL=0.8391
+Epoch 47 Debug: Pre-Tanh Min/Max/Mean: -4.8868/0.5633/-2.3977
+
+Epoch 48 Losses: D=0.5471, G=7.0593, L1=0.1067, KL=0.8483
+Epoch 48 Debug: Pre-Tanh Min/Max/Mean: -4.7175/0.7130/-2.5290
+
+Epoch 49 Losses: D=0.5138, G=7.1491, L1=0.1064, KL=0.8421
+Epoch 49 Debug: Pre-Tanh Min/Max/Mean: -4.8974/0.7058/-2.5660
+
+Epoch 50 Losses: D=0.5012, G=7.2144, L1=0.1060, KL=0.8536
+Epoch 50 Debug: Pre-Tanh Min/Max/Mean: -4.8499/0.5251/-2.6222
+Saving checkpoint and samples at Epoch 50
+--- Starting Evaluation for Epoch 50 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 50 Eval: FID=195.64, IS=2.50, SSIM=0.6539, PSNR=19.37, LPIPS=0.3128
+--- Finished Evaluation for Epoch 50 ---
+
+Epoch 51 Losses: D=0.5333, G=7.1438, L1=0.1068, KL=0.8444
+Epoch 51 Debug: Pre-Tanh Min/Max/Mean: -4.9248/0.7499/-2.5039
+
+Epoch 52 Losses: D=0.5286, G=7.1781, L1=0.1074, KL=0.8514
+Epoch 52 Debug: Pre-Tanh Min/Max/Mean: -4.9648/0.6707/-2.6543
+
+Epoch 53 Losses: D=0.5085, G=7.2212, L1=0.1068, KL=0.8484
+Epoch 53 Debug: Pre-Tanh Min/Max/Mean: -4.9511/0.4587/-2.6096
+
+Epoch 54 Losses: D=0.5200, G=7.2065, L1=0.1072, KL=0.8404
+Epoch 54 Debug: Pre-Tanh Min/Max/Mean: -4.8887/0.5086/-2.4197
+
+Epoch 55 Losses: D=0.4921, G=7.2924, L1=0.1066, KL=0.8553
+Epoch 55 Debug: Pre-Tanh Min/Max/Mean: -4.8537/0.6735/-2.6379
+
+Epoch 56 Losses: D=0.4939, G=7.3895, L1=0.1076, KL=0.8597
+Epoch 56 Debug: Pre-Tanh Min/Max/Mean: -4.8333/0.7596/-2.6560
+
+Epoch 57 Losses: D=0.5229, G=7.3145, L1=0.1074, KL=0.8552
+Epoch 57 Debug: Pre-Tanh Min/Max/Mean: -4.9527/0.8445/-2.6815
+
+Epoch 58 Losses: D=0.4964, G=7.3788, L1=0.1077, KL=0.8571
+Epoch 58 Debug: Pre-Tanh Min/Max/Mean: -4.9066/0.5582/-2.6468
+
+Epoch 59 Losses: D=0.4979, G=7.4073, L1=0.1074, KL=0.8656
+Epoch 59 Debug: Pre-Tanh Min/Max/Mean: -4.8071/0.6381/-2.5287
+
+Epoch 60 Losses: D=0.4968, G=7.4006, L1=0.1075, KL=0.8602
+Epoch 60 Debug: Pre-Tanh Min/Max/Mean: -4.8846/0.4937/-2.5968
+Saving checkpoint and samples at Epoch 60
+
+Epoch 61 Losses: D=0.4994, G=7.4241, L1=0.1078, KL=0.8738
+Epoch 61 Debug: Pre-Tanh Min/Max/Mean: -4.8809/0.5687/-2.5761
+
+Epoch 62 Losses: D=0.5138, G=7.4341, L1=0.1078, KL=0.8729
+Epoch 62 Debug: Pre-Tanh Min/Max/Mean: -4.8468/0.5136/-2.4205
+
+Epoch 63 Losses: D=0.5092, G=7.5002, L1=0.1082, KL=0.8532
+Epoch 63 Debug: Pre-Tanh Min/Max/Mean: -4.9178/0.6698/-2.6701
+
+Epoch 64 Losses: D=0.5289, G=7.4498, L1=0.1083, KL=0.8542
+Epoch 64 Debug: Pre-Tanh Min/Max/Mean: -4.8255/0.6034/-2.6489
+
+Epoch 65 Losses: D=0.5222, G=7.4728, L1=0.1080, KL=0.8770
+Epoch 65 Debug: Pre-Tanh Min/Max/Mean: -4.8466/0.5527/-2.6094
+
+Epoch 66 Losses: D=0.5272, G=7.5019, L1=0.1080, KL=0.8801
+Epoch 66 Debug: Pre-Tanh Min/Max/Mean: -4.7981/0.7123/-2.7122
+
+Epoch 67 Losses: D=0.5248, G=7.5719, L1=0.1083, KL=0.8825
+Epoch 67 Debug: Pre-Tanh Min/Max/Mean: -4.7855/0.6453/-2.7076
+
+Epoch 68 Losses: D=0.5305, G=7.5540, L1=0.1077, KL=0.8861
+Epoch 68 Debug: Pre-Tanh Min/Max/Mean: -4.8497/0.6729/-2.6448
+
+Epoch 69 Losses: D=0.5567, G=7.4952, L1=0.1082, KL=0.8908
+Epoch 69 Debug: Pre-Tanh Min/Max/Mean: -4.8409/0.6261/-2.5443
+
+Epoch 70 Losses: D=0.5578, G=7.5061, L1=0.1079, KL=0.8981
+Epoch 70 Debug: Pre-Tanh Min/Max/Mean: -4.8653/0.5808/-2.7305
+Saving checkpoint and samples at Epoch 70
+
+
+Epoch 71 Losses: D=0.6993, G=9.7322, L1=0.1161, KL=1.0437
+Epoch 71 Diversity: 0.0373
+Epoch 71 Debug: Pre-Tanh Min/Max/Mean: -4.7109/0.5929/-2.2904
+
+Epoch 72 Losses: D=0.7308, G=9.7520, L1=0.1162, KL=1.0447
+Epoch 72 Diversity: 0.0202
+Epoch 72 Debug: Pre-Tanh Min/Max/Mean: -4.7885/0.4056/-2.3242
+
+Epoch 73 Losses: D=0.7020, G=9.8904, L1=0.1160, KL=1.0491
+Epoch 73 Diversity: 0.0271
+Epoch 73 Debug: Pre-Tanh Min/Max/Mean: -4.7062/0.4020/-2.2247
+
+Epoch 74 Losses: D=0.7113, G=9.8951, L1=0.1160, KL=1.0468
+Epoch 74 Diversity: 0.0227
+Epoch 74 Debug: Pre-Tanh Min/Max/Mean: -4.7041/0.4698/-2.3255
+
+Epoch 75 Losses: D=0.6907, G=10.0356, L1=0.1160, KL=1.0463
+Epoch 75 Diversity: 0.0319
+Epoch 75 Debug: Pre-Tanh Min/Max/Mean: -4.7361/0.4566/-2.3176
+
+Epoch 76 Losses: D=0.6971, G=10.0578, L1=0.1159, KL=1.0293
+Epoch 76 Diversity: 0.0270
+Epoch 76 Debug: Pre-Tanh Min/Max/Mean: -4.6872/0.3610/-2.3855
+
+Epoch 77 Losses: D=0.7394, G=10.0150, L1=0.1166, KL=1.0321
+Epoch 77 Diversity: 0.0220
+Epoch 77 Debug: Pre-Tanh Min/Max/Mean: -4.6511/0.5378/-2.3287
+
+Epoch 78 Losses: D=0.7137, G=10.0957, L1=0.1165, KL=1.0278
+Epoch 78 Diversity: 0.0317
+Epoch 78 Debug: Pre-Tanh Min/Max/Mean: -4.6336/0.4084/-2.2956
+
+Epoch 79 Losses: D=0.6972, G=10.2188, L1=0.1170, KL=1.0222
+Epoch 79 Diversity: 0.0192
+Epoch 79 Debug: Pre-Tanh Min/Max/Mean: -4.6928/0.3438/-2.3456
+
+Epoch 80 Losses: D=0.6835, G=10.3190, L1=0.1168, KL=1.0244
+Epoch 80 Diversity: 0.0251
+Epoch 80 Debug: Pre-Tanh Min/Max/Mean: -4.7301/0.6823/-2.4046
+Saving checkpoint and samples at Epoch 80
+--- Starting Evaluation for Epoch 80 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 80 Eval: FID=202.60, IS=2.16, SSIM=0.6186, PSNR=18.65, LPIPS=0.2942
+--- Finished Evaluation for Epoch 80 ---
+
+Epoch 81 Losses: D=0.6857, G=10.3560, L1=0.1171, KL=1.0235
+Epoch 81 Diversity: 0.0246
+Epoch 81 Debug: Pre-Tanh Min/Max/Mean: -4.6300/0.4268/-2.3144
+
+Epoch 82 Losses: D=0.7012, G=10.3618, L1=0.1174, KL=1.0193
+Epoch 82 Diversity: 0.0201
+Epoch 82 Debug: Pre-Tanh Min/Max/Mean: -4.5866/0.4884/-2.4138
+
+Epoch 83 Losses: D=0.7268, G=10.3075, L1=0.1175, KL=1.0184
+Epoch 83 Diversity: 0.0226
+Epoch 83 Debug: Pre-Tanh Min/Max/Mean: -4.6026/0.5545/-2.3276
+
+Epoch 84 Losses: D=0.7038, G=10.4100, L1=0.1174, KL=1.0104
+Epoch 84 Diversity: 0.0225
+Epoch 84 Debug: Pre-Tanh Min/Max/Mean: -4.6481/0.5035/-2.3464
+
+Epoch 85 Losses: D=0.7078, G=10.4128, L1=0.1181, KL=1.0089
+Epoch 85 Diversity: 0.0276
+Epoch 85 Debug: Pre-Tanh Min/Max/Mean: -4.6764/0.5532/-2.3585
+
+Epoch 86 Losses: D=0.7297, G=10.3596, L1=0.1181, KL=1.0078
+Epoch 86 Diversity: 0.0277
+Epoch 86 Debug: Pre-Tanh Min/Max/Mean: -4.7842/0.6990/-2.5070
+
+Epoch 87 Losses: D=0.7242, G=10.3981, L1=0.1183, KL=1.0094
+Epoch 87 Diversity: 0.0278
+Epoch 87 Debug: Pre-Tanh Min/Max/Mean: -4.7000/0.5249/-2.3616
+
+Epoch 88 Losses: D=0.7154, G=10.4536, L1=0.1187, KL=1.0172
+Epoch 88 Diversity: 0.0292
+Epoch 88 Debug: Pre-Tanh Min/Max/Mean: -4.6821/0.6561/-2.3561
+
+Epoch 89 Losses: D=0.7030, G=10.5598, L1=0.1196, KL=1.0120
+Epoch 89 Diversity: 0.0252
+Epoch 89 Debug: Pre-Tanh Min/Max/Mean: -4.7419/0.5150/-2.4051
+
+Epoch 90 Losses: D=0.7591, G=10.3979, L1=0.1198, KL=1.0172
+Epoch 90 Diversity: 0.0298
+Epoch 90 Debug: Pre-Tanh Min/Max/Mean: -4.7487/0.5117/-2.3633
+Saving checkpoint and samples at Epoch 90
+--- Starting Evaluation for Epoch 90 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 90 Eval: FID=194.21, IS=2.13, SSIM=0.6149, PSNR=18.60, LPIPS=0.2968
+--- Finished Evaluation for Epoch 90 ---
+
+
+Epoch 91 Losses: D=0.6320, G=11.2821, L1=0.1208, KL=1.0294
+Epoch 91 Diversity: 0.0322
+Applying LR decay to Discriminator. Old LR: 4.80e-06
+New LR: 4.56e-06
+Epoch 91 Debug: Pre-Tanh Min/Max/Mean: -4.5759/0.5880/-2.4324
+
+Epoch 92 Losses: D=0.6596, G=11.3177, L1=0.1206, KL=1.0238
+Epoch 92 Diversity: 0.0322
+Applying LR decay to Discriminator. Old LR: 4.54e-06
+New LR: 4.31e-06
+Epoch 92 Debug: Pre-Tanh Min/Max/Mean: -4.6836/0.6924/-2.3950
+
+Epoch 93 Losses: D=0.6653, G=11.3549, L1=0.1209, KL=1.0303
+Epoch 93 Diversity: 0.0315
+Applying LR decay to Discriminator. Old LR: 4.25e-06
+New LR: 4.04e-06
+Epoch 93 Debug: Pre-Tanh Min/Max/Mean: -4.6009/0.6938/-2.4268
+
+Epoch 94 Losses: D=0.7413, G=11.2348, L1=0.1212, KL=1.0253
+Epoch 94 Diversity: 0.0286
+Applying LR decay to Discriminator. Old LR: 3.95e-06
+New LR: 3.75e-06
+Epoch 94 Debug: Pre-Tanh Min/Max/Mean: -4.5118/0.6470/-2.4643
+
+Epoch 95 Losses: D=0.7120, G=11.3125, L1=0.1212, KL=1.0223
+Epoch 95 Diversity: 0.0264
+Applying LR decay to Discriminator. Old LR: 3.63e-06
+New LR: 3.45e-06
+Epoch 95 Debug: Pre-Tanh Min/Max/Mean: -4.6624/0.7141/-2.5331
+
+Epoch 96 Losses: D=0.7879, G=11.1834, L1=0.1216, KL=1.0149
+Epoch 96 Diversity: 0.0252
+Applying LR decay to Discriminator. Old LR: 3.31e-06
+New LR: 3.15e-06
+Epoch 96 Debug: Pre-Tanh Min/Max/Mean: -4.6025/0.6578/-2.4774
+
+Epoch 97 Losses: D=0.7772, G=11.2532, L1=0.1216, KL=1.0221
+Epoch 97 Diversity: 0.0252
+Applying LR decay to Discriminator. Old LR: 3.00e-06
+New LR: 2.85e-06
+Epoch 97 Debug: Pre-Tanh Min/Max/Mean: -4.5792/0.6805/-2.4984
+
+Epoch 98 Losses: D=0.8091, G=11.2235, L1=0.1219, KL=1.0239
+Epoch 98 Diversity: 0.0220
+Applying LR decay to Discriminator. Old LR: 2.69e-06
+New LR: 2.56e-06
+Epoch 98 Debug: Pre-Tanh Min/Max/Mean: -4.7028/0.6324/-2.5137
+
+Epoch 99 Losses: D=0.8500, G=11.1670, L1=0.1220, KL=1.0206
+Epoch 99 Diversity: 0.0243
+Applying LR decay to Discriminator. Old LR: 2.40e-06
+New LR: 2.28e-06
+Epoch 99 Debug: Pre-Tanh Min/Max/Mean: -4.6337/0.4832/-2.5750
+
+Epoch 100 Losses: D=0.8305, G=11.2586, L1=0.1222, KL=1.0193
+Epoch 100 Diversity: 0.0241
+Applying LR decay to Discriminator. Old LR: 2.13e-06
+New LR: 2.02e-06
+Epoch 100 Debug: Pre-Tanh Min/Max/Mean: -4.6132/0.6253/-2.4850
+Saving checkpoint and samples at Epoch 100
+--- Starting Evaluation for Epoch 100 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 100 Eval: FID=201.33, IS=2.34, SSIM=0.6226, PSNR=18.33, LPIPS=0.3120
+--- Finished Evaluation for Epoch 100 ---
+
+Epoch 101 Losses: D=0.9182, G=11.1073, L1=0.1225, KL=1.0192
+Epoch 101 Diversity: 0.0313
+Applying LR decay to Discriminator. Old LR: 1.89e-06
+New LR: 1.79e-06
+Epoch 101 Debug: Pre-Tanh Min/Max/Mean: -4.6183/0.5039/-2.4446
+
+Epoch 102 Losses: D=0.9426, G=11.0747, L1=0.1222, KL=1.0227
+Epoch 102 Diversity: 0.0297
+Applying LR decay to Discriminator. Old LR: 1.67e-06
+New LR: 1.58e-06
+Epoch 102 Debug: Pre-Tanh Min/Max/Mean: -4.6121/0.4721/-2.4325
+
+Epoch 103 Losses: D=0.9802, G=11.0283, L1=0.1222, KL=1.0283
+Epoch 103 Diversity: 0.0373
+Applying LR decay to Discriminator. Old LR: 1.48e-06
+New LR: 1.40e-06
+Epoch 103 Debug: Pre-Tanh Min/Max/Mean: -4.6761/0.4990/-2.4629
+
+Epoch 104 Losses: D=1.0259, G=10.9661, L1=0.1222, KL=1.0283
+Epoch 104 Diversity: 0.0318
+Applying LR decay to Discriminator. Old LR: 1.32e-06
+New LR: 1.25e-06
+Epoch 104 Debug: Pre-Tanh Min/Max/Mean: -4.6547/0.6169/-2.4559
+
+Epoch 105 Losses: D=1.0825, G=10.8948, L1=0.1221, KL=1.0218
+Epoch 105 Diversity: 0.0320
+Applying LR decay to Discriminator. Old LR: 1.19e-06
+New LR: 1.13e-06
+Epoch 105 Debug: Pre-Tanh Min/Max/Mean: -4.6862/0.5209/-2.4957
+
+Epoch 106 Losses: D=1.1236, G=10.8627, L1=0.1223, KL=1.0247
+Epoch 106 Diversity: 0.0345
+Applying LR decay to Discriminator. Old LR: 1.09e-06
+New LR: 1.04e-06
+Epoch 106 Debug: Pre-Tanh Min/Max/Mean: -4.7122/0.5969/-2.4650
+
+Epoch 107 Losses: D=1.1671, G=10.8298, L1=0.1222, KL=1.0350
+Epoch 107 Diversity: 0.0288
+Applying LR decay to Discriminator. Old LR: 1.03e-06
+New LR: 9.74e-07
+Epoch 107 Debug: Pre-Tanh Min/Max/Mean: -4.7016/0.5046/-2.5620
+
+Epoch 108 Losses: D=1.1981, G=10.7347, L1=0.1218, KL=1.0344
+Epoch 108 Diversity: 0.0351
+Applying LR decay to Discriminator. Old LR: 9.85e-07
+New LR: 9.36e-07
+Epoch 108 Debug: Pre-Tanh Min/Max/Mean: -4.6799/0.5362/-2.5189
+
+Epoch 109 Losses: D=1.2187, G=10.7197, L1=0.1219, KL=1.0348
+Epoch 109 Diversity: 0.0361
+Applying LR decay to Discriminator. Old LR: 9.71e-07
+New LR: 9.23e-07
+Epoch 109 Debug: Pre-Tanh Min/Max/Mean: -4.7124/0.5172/-2.5681
+
+Epoch 110 Losses: D=1.2189, G=10.7209, L1=0.1222, KL=1.0338
+Epoch 110 Diversity: 0.0338
+Applying LR decay to Discriminator. Old LR: 9.81e-07
+New LR: 9.32e-07
+Epoch 110 Debug: Pre-Tanh Min/Max/Mean: -4.7026/0.6489/-2.5506
+Saving checkpoint and samples at Epoch 110
+--- Starting Evaluation for Epoch 110 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 110 Eval: FID=215.37, IS=2.39, SSIM=0.6191, PSNR=18.23, LPIPS=0.3072
+--- Finished Evaluation for Epoch 110 ---
+Training completed!

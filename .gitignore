@@ -1,0 +1,27 @@
+# Dataset (download from Kaggle, see README)
+data/
+
+# Model weights (too large for GitHub; 133 MB > 100 MB limit)
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Original unorganised files (kept locally only)
+_archive/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Experiment tracking / training outputs
+wandb/
+*.err
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

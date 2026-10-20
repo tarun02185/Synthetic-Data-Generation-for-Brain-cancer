@@ -1,0 +1,15 @@
+# Python 3.10 (conda env "gan" on the HPC). Versions were not recorded; these are the packages imported.
+torch
+torchvision
+numpy
+pillow
+tqdm
+matplotlib
+pandas
+scikit-image
+torchmetrics[image]      # FID for WGAN-GP and GAN-VAE evaluation
+torch-fidelity           # FID + Inception Score for the wavelet model
+lpips                    # LPIPS metric and wavelet perceptual loss
+pytorch_wavelets         # DWTForward / DWTInverse (Haar) for the wavelet model
+PyWavelets               # dependency of pytorch_wavelets
+wandb                    # optional experiment logging (wavelet model, --wandb flag)

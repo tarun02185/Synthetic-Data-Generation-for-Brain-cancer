@@ -1,0 +1,141 @@
+GPU cache cleared. Allocated: 0.0 MB
+Found 5000 images in /home/tanmoyhazra/gan_project/data/
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Resuming from checkpoint: /home/tanmoyhazra/gan_project/checkpoints_gw_retune/checkpoint_epoch_0090.pth
+Resumed. Starting from Epoch 90
+Schedulers reset. Will run for 20 more epochs.
+Training from Epoch 91 up to Epoch 110.
+
+Epoch 91 Losses: D=0.6320, G=11.2821, L1=0.1208, KL=1.0294
+Epoch 91 Diversity: 0.0322
+Applying LR decay to Discriminator. Old LR: 4.80e-06
+New LR: 4.56e-06
+Epoch 91 Debug: Pre-Tanh Min/Max/Mean: -4.5759/0.5880/-2.4324
+
+Epoch 92 Losses: D=0.6596, G=11.3177, L1=0.1206, KL=1.0238
+Epoch 92 Diversity: 0.0322
+Applying LR decay to Discriminator. Old LR: 4.54e-06
+New LR: 4.31e-06
+Epoch 92 Debug: Pre-Tanh Min/Max/Mean: -4.6836/0.6924/-2.3950
+
+Epoch 93 Losses: D=0.6653, G=11.3549, L1=0.1209, KL=1.0303
+Epoch 93 Diversity: 0.0315
+Applying LR decay to Discriminator. Old LR: 4.25e-06
+New LR: 4.04e-06
+Epoch 93 Debug: Pre-Tanh Min/Max/Mean: -4.6009/0.6938/-2.4268
+
+Epoch 94 Losses: D=0.7413, G=11.2348, L1=0.1212, KL=1.0253
+Epoch 94 Diversity: 0.0286
+Applying LR decay to Discriminator. Old LR: 3.95e-06
+New LR: 3.75e-06
+Epoch 94 Debug: Pre-Tanh Min/Max/Mean: -4.5118/0.6470/-2.4643
+
+Epoch 95 Losses: D=0.7120, G=11.3125, L1=0.1212, KL=1.0223
+Epoch 95 Diversity: 0.0264
+Applying LR decay to Discriminator. Old LR: 3.63e-06
+New LR: 3.45e-06
+Epoch 95 Debug: Pre-Tanh Min/Max/Mean: -4.6624/0.7141/-2.5331
+
+Epoch 96 Losses: D=0.7879, G=11.1834, L1=0.1216, KL=1.0149
+Epoch 96 Diversity: 0.0252
+Applying LR decay to Discriminator. Old LR: 3.31e-06
+New LR: 3.15e-06
+Epoch 96 Debug: Pre-Tanh Min/Max/Mean: -4.6025/0.6578/-2.4774
+
+Epoch 97 Losses: D=0.7772, G=11.2532, L1=0.1216, KL=1.0221
+Epoch 97 Diversity: 0.0252
+Applying LR decay to Discriminator. Old LR: 3.00e-06
+New LR: 2.85e-06
+Epoch 97 Debug: Pre-Tanh Min/Max/Mean: -4.5792/0.6805/-2.4984
+
+Epoch 98 Losses: D=0.8091, G=11.2235, L1=0.1219, KL=1.0239
+Epoch 98 Diversity: 0.0220
+Applying LR decay to Discriminator. Old LR: 2.69e-06
+New LR: 2.56e-06
+Epoch 98 Debug: Pre-Tanh Min/Max/Mean: -4.7028/0.6324/-2.5137
+
+Epoch 99 Losses: D=0.8500, G=11.1670, L1=0.1220, KL=1.0206
+Epoch 99 Diversity: 0.0243
+Applying LR decay to Discriminator. Old LR: 2.40e-06
+New LR: 2.28e-06
+Epoch 99 Debug: Pre-Tanh Min/Max/Mean: -4.6337/0.4832/-2.5750
+
+Epoch 100 Losses: D=0.8305, G=11.2586, L1=0.1222, KL=1.0193
+Epoch 100 Diversity: 0.0241
+Applying LR decay to Discriminator. Old LR: 2.13e-06
+New LR: 2.02e-06
+Epoch 100 Debug: Pre-Tanh Min/Max/Mean: -4.6132/0.6253/-2.4850
+Saving checkpoint and samples at Epoch 100
+--- Starting Evaluation for Epoch 100 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 100 Eval: FID=201.33, IS=2.34, SSIM=0.6226, PSNR=18.33, LPIPS=0.3120
+--- Finished Evaluation for Epoch 100 ---
+
+Epoch 101 Losses: D=0.9182, G=11.1073, L1=0.1225, KL=1.0192
+Epoch 101 Diversity: 0.0313
+Applying LR decay to Discriminator. Old LR: 1.89e-06
+New LR: 1.79e-06
+Epoch 101 Debug: Pre-Tanh Min/Max/Mean: -4.6183/0.5039/-2.4446
+
+Epoch 102 Losses: D=0.9426, G=11.0747, L1=0.1222, KL=1.0227
+Epoch 102 Diversity: 0.0297
+Applying LR decay to Discriminator. Old LR: 1.67e-06
+New LR: 1.58e-06
+Epoch 102 Debug: Pre-Tanh Min/Max/Mean: -4.6121/0.4721/-2.4325
+
+Epoch 103 Losses: D=0.9802, G=11.0283, L1=0.1222, KL=1.0283
+Epoch 103 Diversity: 0.0373
+Applying LR decay to Discriminator. Old LR: 1.48e-06
+New LR: 1.40e-06
+Epoch 103 Debug: Pre-Tanh Min/Max/Mean: -4.6761/0.4990/-2.4629
+
+Epoch 104 Losses: D=1.0259, G=10.9661, L1=0.1222, KL=1.0283
+Epoch 104 Diversity: 0.0318
+Applying LR decay to Discriminator. Old LR: 1.32e-06
+New LR: 1.25e-06
+Epoch 104 Debug: Pre-Tanh Min/Max/Mean: -4.6547/0.6169/-2.4559
+
+Epoch 105 Losses: D=1.0825, G=10.8948, L1=0.1221, KL=1.0218
+Epoch 105 Diversity: 0.0320
+Applying LR decay to Discriminator. Old LR: 1.19e-06
+New LR: 1.13e-06
+Epoch 105 Debug: Pre-Tanh Min/Max/Mean: -4.6862/0.5209/-2.4957
+
+Epoch 106 Losses: D=1.1236, G=10.8627, L1=0.1223, KL=1.0247
+Epoch 106 Diversity: 0.0345
+Applying LR decay to Discriminator. Old LR: 1.09e-06
+New LR: 1.04e-06
+Epoch 106 Debug: Pre-Tanh Min/Max/Mean: -4.7122/0.5969/-2.4650
+
+Epoch 107 Losses: D=1.1671, G=10.8298, L1=0.1222, KL=1.0350
+Epoch 107 Diversity: 0.0288
+Applying LR decay to Discriminator. Old LR: 1.03e-06
+New LR: 9.74e-07
+Epoch 107 Debug: Pre-Tanh Min/Max/Mean: -4.7016/0.5046/-2.5620
+
+Epoch 108 Losses: D=1.1981, G=10.7347, L1=0.1218, KL=1.0344
+Epoch 108 Diversity: 0.0351
+Applying LR decay to Discriminator. Old LR: 9.85e-07
+New LR: 9.36e-07
+Epoch 108 Debug: Pre-Tanh Min/Max/Mean: -4.6799/0.5362/-2.5189
+
+Epoch 109 Losses: D=1.2187, G=10.7197, L1=0.1219, KL=1.0348
+Epoch 109 Diversity: 0.0361
+Applying LR decay to Discriminator. Old LR: 9.71e-07
+New LR: 9.23e-07
+Epoch 109 Debug: Pre-Tanh Min/Max/Mean: -4.7124/0.5172/-2.5681
+
+Epoch 110 Losses: D=1.2189, G=10.7209, L1=0.1222, KL=1.0338
+Epoch 110 Diversity: 0.0338
+Applying LR decay to Discriminator. Old LR: 9.81e-07
+New LR: 9.32e-07
+Epoch 110 Debug: Pre-Tanh Min/Max/Mean: -4.7026/0.6489/-2.5506
+Saving checkpoint and samples at Epoch 110
+--- Starting Evaluation for Epoch 110 ---
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/tanmoyhazra/.conda/envs/gan/lib/python3.10/site-packages/lpips/weights/v0.1/vgg.pth
+Epoch 110 Eval: FID=215.37, IS=2.39, SSIM=0.6191, PSNR=18.23, LPIPS=0.3072
+--- Finished Evaluation for Epoch 110 ---
+Training completed!

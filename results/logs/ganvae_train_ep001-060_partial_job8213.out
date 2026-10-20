@@ -1,0 +1,13 @@
+[INFO] Checkpoint saved: /home/tanmoyhazra/gan_project/checkpoints1/checkpoint_epoch_10.pth
+[METRICS] Epoch 10 -> FID: 130.64248657226562, SSIM: -0.036436566822230815, PSNR: 0.48619858811842276
+[INFO] Checkpoint saved: /home/tanmoyhazra/gan_project/checkpoints1/checkpoint_epoch_20.pth
+[METRICS] Epoch 20 -> FID: 124.84890747070312, SSIM: -0.038699990592431274, PSNR: 0.6670554009079933
+[INFO] Checkpoint saved: /home/tanmoyhazra/gan_project/checkpoints1/checkpoint_epoch_30.pth
+[METRICS] Epoch 30 -> FID: 128.78675842285156, SSIM: -0.03748312754090875, PSNR: 0.6202013684500707
+[INFO] Checkpoint saved: /home/tanmoyhazra/gan_project/checkpoints1/checkpoint_epoch_40.pth
+[METRICS] Epoch 40 -> FID: 164.4200897216797, SSIM: -0.03670728665078059, PSNR: 0.5828648534487002
+[INFO] Checkpoint saved: /home/tanmoyhazra/gan_project/checkpoints1/checkpoint_epoch_50.pth
+[METRICS] Epoch 50 -> FID: 162.5347442626953, SSIM: -0.035214774283231234, PSNR: 0.6058606107276865
+
+[INFO] Starting fade-in: 64 -> 128 at epoch 60
+[INFO] New generator created and loader updated to 128px. Fade-in will proceed for 10 epochs.
